@@ -1,0 +1,14 @@
+
+streamlit
+pypdf
+pandas
+openpyxl
+python-docx
+python-pptx
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-ollama
+sentence-transformers
+faiss-cpu

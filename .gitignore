@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.env
+
+# Uploaded documents and local indexes
+uploads/
+data/
+faiss_index/
+index/
+*.faiss
+*.pkl
+
+# Local configuration and secrets
+.streamlit/secrets.toml
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
